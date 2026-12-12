@@ -1,0 +1,7 @@
+# Runtime data: models, API keys, logs, install artifacts
+data/
+logs/
+*.part
+*.tmp
+api.key
+.env
