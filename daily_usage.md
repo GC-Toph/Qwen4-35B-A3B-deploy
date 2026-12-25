@@ -36,6 +36,7 @@ bash scripts/start.sh             # 默认参数（CTX_SIZE=8192）
 ```bash
 CTX_SIZE=16384 bash scripts/start.sh              # 加大上下文
 CTX_SIZE=524288 VISION=1 bash scripts/start.sh    # 512K 上下文 + 视觉（需已 VISION=1 下载）
+BATCH_SIZE=2048 UBATCH_SIZE=512 FLASH_ATTN=on CTX_SIZE=524288 VISION=1 bash scripts/start.sh
 ```
 
 ## 3. 建立 SSH 隧道（笔记本）
